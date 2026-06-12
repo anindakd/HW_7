@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin: 0 auto;
+  width: 1152px;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+ul {
+  list-style: none;
+}
+
+:root {
+  --neutral-white: #fff;
+  --neutral-silver: #f5f7fa;
+  --neutral-grey-blue: #abbed1;
+  --neutral-l-grey: #89939e;
+  --neutral-grey: #717171;
+  --neutral-d-grey: #4d4d4d;
+  --neutral-black: #263238;
+  --neutral-white-stroke: #abbed1;
+  --brand-info: #2194f3;
+  --brand-secondary: #263238;
+  --brand-primary: #4caf4f;
+  --shade-s1: #43a046;
+  --shade-s2: #388e3b;
+  --shade-s3: #237d31;
+  --shade-s4: #1b5e1f;
+  --shade-s5: #103e13;
+  --tint-t1: #66bb69;
+  --tint-t2: #81c784;
+  --tint-t3: #a5d6a7;
+  --tint-t4: #c8e6c9;
+  --tint-t5: #e8f5e9;
+  --action-success: #2e7d31;
+  --action-error: #e53835;
+  --action-warning: #fbc02d;
+  --font-family: "Inter", sans-serif;
+  --second-family: "Montserrat", sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+}
+
+/* =============== NAVIGATION BAR START ====================*/
+
+.nav-container {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  background: var(--neutral-silver);
+  align-items: center;
+  justify-content: space-between;
+  display: flex;
+  padding: 0 calc((100% - 1152px) / 2); 
+  width: 100%; 
+}
+
+.logo-text {
+  color: var(--neutral-black);
+  font-size: 22px;
+  font-weight: 700;
+  font-family: var(--second-family);
+}
+
+.logo-img {
+  width: auto;
+  height: 24px;
+}
+
+.logo {
+  gap: 10px;
+  align-items: center;
+  display: flex;
+}
+
+.nav-list {
+  gap: 50px;
+  display: flex;
+}
+
+.nav-menu {
+  justify-content: center;
+  display: flex;
+}
+
+.nav-link:hover {
+  color: var(--brand-primary);
+}
+
+.nav-link {
+  line-height: 150%;
+  text-transform: capitalize;
+  color: #18191f;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: var(--font-family);
+  padding: 30px 0;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-link:hover::after {
+  visibility: visible;
+  opacity: 1;
+  width: 100%;
+}
+
+.nav-link.active {
+  font-weight: 500;
+}
+
+.nav-link::after {
+  background-color: var(--brand-primary);
+  height: 2px;
+  width: 0%;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.4s ease-in-out;
+  content: "";
+}
+
+.btn-login:hover {
+  outline: 1px solid var(--brand-primary);
+}
+
+.nav-actions {
+  gap: 12px;
+  align-items: center;
+  display: flex;
+}
+
+.btn-signup:hover {
+  color: var(--brand-primary);
+  outline: 1px solid var(--brand-primary);
+  background-color: transparent;
+}
+
+.nav-actions a {
+  border-radius: 6px;
+  padding: 10px 20px;
+  text-align: center;
+  line-height: 143%;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: var(--font-family);
+  transition: all 0.3s ease;
+}
+
+.btn-signup {
+  color: var(--neutral-white);
+  background-color: var(--brand-primary);
+}
+
+.btn-login {
+  color: var(--brand-primary);
+}
+
+/* =============== NAVIGATION BAR END ======================*/
